@@ -14,4 +14,4 @@ http://localhost:8042/patients/{id}/media?extended
 
 ![orthanc log](https://github.com/mbarnig/cornerstoneArchiveImageLoader/blob/master/images/dicomdir_type3.png)   
 
-The dumpDICOMDIR of the present project does not use the Type-3 tag, but reads the series description from the first instance of the series in the archive, to comply with standard DICOMDIR files.
+The [dumpDICOMDIR](https://github.com/mbarnig/cornerstoneArchiveImageLoader/blob/master/src/imageLoader/archive/dumpDICOMDIR.js) function of the present project does not use the Type-3 tag, but reads the series description from the first instance of the series in the archive, to comply with standard DICOMDIR files.
